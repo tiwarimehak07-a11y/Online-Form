@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .form-box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+
+        .form-box h2 {
+            margin-bottom: 10px;
+        }
+
+        .form-desc {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .input-group input,
+        .input-group select,
+        .input-group textarea {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+        </style>
+</head>
+
+<body>
+    <div class="form-box">
+        <h2>Online Registration Form</h2>
+        <p class="form-desc">Fill out the form carefully for registration.</p>
+
+        <form>
+            <div class="input-group">
+                <label>Full Name *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email *</label>
+                <input type="email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="input-group">
+                <label>Select Course *</label>
+                <select required>
+                    <option value="">Choose...</option>
+                    <option>Web Development</option>
+                    <option>Data Science</option>
+                    <option>Graphic Designing</option>
+                    <option>Cyber Security</option>
+                    <option>Machine Learning</option>
+                    <option>Cloud Computing</option>
+                    <option>Full Stack Development</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Gender *</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" required> Male</label>
+                    <label><input type="radio" name="gender" required> Female</label>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Address</label>
+                <textarea></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+
+    </div>
+</body>
+</html>
